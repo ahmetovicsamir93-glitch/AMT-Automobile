@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AMT AUTOMOBILE</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background: black;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1611582929645-73f41f57c10b') center/cover no-repeat;
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+    .content {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .contact {
+      background: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .contact img {
+      width: 180px;
+      margin-bottom: 10px;
+    }
+    .contact-info {
+      margin-top: 20px;
+    }
+    .contact-info p {
+      margin: 6px 0;
+      font-size: 18px;
+    }
+    .footer {
+      background: #222;
+      color: #ccc;
+      text-align: center;
+      padding: 10px;
+    }
+    a {
+      color: #e53935;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>AMT AUTOMOBILE</h1>
+    <p>Dépannage & Remorquage 24h/24 - 7j/7</p>
+  </header>
+
+  <section class="hero">
+    <h2>Service rapide, fiable et disponible</h2>
+    <p>Montpellier - Lunel - Béziers - Nîmes - Agde</p>
+  </section>
+
+  <section class="content">
+    <h2>Contactez-nous à tout moment</h2>
+    <p>Nous sommes disponibles 24h/24, 7j/7 pour tous vos besoins de dépannage et remorquage.</p>
+    <p><strong>Téléphone : <a href="tel:0752825923">0752825923</a></strong></p>
+    <p><strong>Email : <a href="mailto:automobileamt@gmail.com">automobileamt@gmail.com</a></strong></p>
+    <p><strong>Facebook : <a href="https://www.facebook.com/share/1JYTX6f2an/" target="_blank">AMT AUTOMOBILE</a></strong></p>
+  </section>
+
+  <section class="contact">
+    <img src="https://chat.openai.com/cdn-cgi/imagedelivery/hPpi3kHgUkW7kDfG7n3jhw/bc205cb7-0f6f-4f23-990f-f0cc636e4c00/public" alt="AMT Logo">
+    <img src="https://chat.openai.com/cdn-cgi/imagedelivery/hPpi3kHgUkW7kDfG7n3jhw/2b968295-bd53-43b0-8997-96dd7fc9f849/public" alt="AMT Van">
+    <div class="contact-info">
+      <p>📍 Zones : Montpellier, Lunel, Béziers, Nîmes, Agde</p>
+      <p>📞 0752825923</p>
+      <p>📧 automobileamt@gmail.com</p>
+    </div>
+  </section>
+
+  <div class="footer">
+    &copy; 2025 AMT AUTOMOBILE. Tous droits réservés.
+  </div>
+</body>
+</html>
